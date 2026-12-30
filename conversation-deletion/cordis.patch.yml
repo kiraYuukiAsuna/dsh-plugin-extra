@@ -1,0 +1,3 @@
+- insert:
+    - id: conversation-deletion
+      name: '@local/conversation-deletion'

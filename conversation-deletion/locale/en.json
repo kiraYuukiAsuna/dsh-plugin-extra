@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete conversations",
+    "description": "Adds Delete conversation to each session's More menu. Permanently removes the session and its subagent and side conversations; forks are kept. Deletion cannot be undone and requires a storage backend that supports it."
+  }
+}
